@@ -1,0 +1,1 @@
+La idea es crea un componente cupones. 
